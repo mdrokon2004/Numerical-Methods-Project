@@ -1,5 +1,8 @@
 # Solution of System of Linear Equations using Gauss-Jacobi and Gauss-Seidel Methods
 
+**[Open the live app](https://numerical-methods-project-kvm9jwhggnbzbwcypyfmdt.streamlit.app/)**
+(if it has gone to sleep, press the button to wake it and wait a moment)
+
 A Streamlit web application built for a university **Numerical Methods**
 course project. It solves any n × n system of linear equations `Ax = b`
 using two classical stationary iterative methods:
